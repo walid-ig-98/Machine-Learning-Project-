@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+scikit-learn>=1.2
+lightgbm
+statsmodels
+matplotlib
+shap
+joblib
+fastapi
+uvicorn
