@@ -99,4 +99,4 @@ Note: load the model with the same version of scikit-learn as the one used to tr
 
 ## Use of generative AI
 
-We used Claude (Anthropic) to help write and debug the code, explain some methods and structure the report. All code was checked by the authors.
+We used Claude (Anthropic) to write the whole code, explain some methods and structure the report. All information was checked by the authors.
